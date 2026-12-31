@@ -1,12 +1,12 @@
 {
  "username": "hetanshdoshi25-max",
- "generated_at": "2026-12-30T13:10:33+00:00",
+ "generated_at": "2026-12-31T13:29:21+00:00",
  "range": {
   "from": "2025-12-28",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "total": 418,
- "current_streak": 15,
+ "total": 420,
+ "current_streak": 16,
  "longest_streak": 116,
  "longest_streak_range": [
   "2026-08-21",
@@ -29,7 +29,7 @@
   "2026-09": 104,
   "2026-10": 113,
   "2026-11": 75,
-  "2026-12": 64
+  "2026-12": 66
  },
  "days": [
   {
@@ -2236,6 +2236,12 @@
   },
   {
    "date": "2026-12-30",
+   "count": 2,
+   "level": 1,
+   "week": 52
+  },
+  {
+   "date": "2026-12-31",
    "count": 1,
    "level": 1,
    "week": 52
